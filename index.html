@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RYNQ — Beyond the Clouds</title>
+  <meta name="description" content="A monochrome, night-sky landing page.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="clouds" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="brand">
+      <img src="logo.svg" alt="" width="34" height="34">
+      <span>RYNQ</span>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact" class="pill">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="logo-wrap">
+        <img src="logo.svg" alt="RYNQ logo" class="hero-logo">
+      </div>
+      <h1 class="glitch" data-text="BEYOND THE CLOUDS">BEYOND THE CLOUDS</h1>
+      <p class="sub">A quiet orbit above the noise. Built in black, white and everything between.</p>
+      <div class="cta">
+        <a href="#work" class="btn solid">Explore</a>
+        <a href="#contact" class="btn ghost">Get in touch</a>
+      </div>
+      <div class="scroll-hint">scroll</div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About</h2>
+      <p class="lead">We build things that feel like looking up at night: calm, vast, and a little mysterious. Replace this text with your own story.</p>
+      <div class="stats">
+        <div><b data-count="120">0</b><span>Projects</span></div>
+        <div><b data-count="48">0</b><span>Clients</span></div>
+        <div><b data-count="7">0</b><span>Years</span></div>
+      </div>
+    </section>
+
+    <section id="work" class="section reveal">
+      <h2>Work</h2>
+      <div class="grid">
+        <article class="card tilt"><span class="num">01</span><h3>Orbit</h3><p>Short description of your first project or service goes here.</p></article>
+        <article class="card tilt"><span class="num">02</span><h3>Eclipse</h3><p>Short description of your second project or service goes here.</p></article>
+        <article class="card tilt"><span class="num">03</span><h3>Nebula</h3><p>Short description of your third project or service goes here.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p class="lead">Say hello. We reply from somewhere above the clouds.</p>
+      <form class="form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Sent ✓';">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="4" placeholder="Message" required></textarea>
+        <button class="btn solid" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logo.svg" alt="" width="22" height="22">
+    <span>© <span id="year"></span> RYNQ</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

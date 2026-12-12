@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Brand logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6e6e6"/>
+      <stop offset="1" stop-color="#8c8c8c"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="#fff"/>
+      <stop offset="0.95" stop-color="#000"/>
+    </linearGradient>
+    <mask id="pm" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="420">
+      <rect width="720" height="420" fill="url(#fade)"/>
+    </mask>
+    <mask id="crescent" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="420">
+      <rect width="720" height="420" fill="#000"/>
+      <circle cx="380" cy="240" r="212" fill="#fff"/>
+      <circle cx="392" cy="252" r="158" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#pm)">
+    <rect width="720" height="420" fill="url(#g)" mask="url(#crescent)"/>
+  </g>
+  <g transform="rotate(-17 358 195)">
+    <path fill="url(#g)" d="M 8 195 A 350 105 0 0 0 708 195 A 305 42 0 0 1 58 195 Z"/>
+  </g>
+</svg>
